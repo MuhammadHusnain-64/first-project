@@ -35,3 +35,18 @@ padding: 0;}
     height: 40px;
     width: 40px;
 }
+
+h1:hover{
+    color: rgb(0, 255, 191);
+    text-decoration: none;
+}
+
+a{
+    display: inline-block;
+    transition: color 0.3S ease;
+    cursor: pointer;
+}
+ a:hover{
+    transform: scale(1.2);
+    
+ }  
