@@ -1,0 +1,37 @@
+    
+        @import url('https://www.flaticon.com/');
+        body{
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 20px;
+            border: 7px solid #ccc;
+            background-color: black;
+            color: white;
+        }
+
+h1{
+    margin: 0%;
+    color: rgb(33, 161, 212); 
+display: flex;
+text-decoration: underline; }
+ p{
+    margin: 0%; 
+padding: 0;}
+
+    .a img{
+        width:80px;
+        height:80px;
+        border-radius: 50%;
+        margin-left: auto;
+         display: block;
+    }
+.b img{    width: 100%;
+    height: auto;}
+ 
+.contact img{
+    margin: 20px;
+    margin-top: 40px;
+    padding-right: 40px;
+    height: 40px;
+    width: 40px;
+}
